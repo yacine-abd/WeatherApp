@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "WeatherApp",
+    "slug": "weatherapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.yacine.weatherapp"
+    },
+    "plugins": ["expo-location", "expo-notifications"]
+  }
+}
