@@ -92,10 +92,9 @@ npm install
 
 ## 📱 Android Build
 
-The project is configured for Expo Application Services (EAS).
+The Android version of WeatherApp was built using Expo Application Services (EAS).
 
-The EAS configuration can be found in:
-
+🔗 [View Android Build on Expo](https://expo.dev/accounts/yacinebr3lol/projects/weatherapp/builds/28bfa007-2fbd-48c8-ae90-6111842c5bce)
 ```text
 eas.json
 ```
