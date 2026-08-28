@@ -1,68 +1,122 @@
-# WeatherApp Complete
+# 🌤️ WeatherApp
 
-A React Native / Expo weather app with:
+A modern mobile weather application built with **React Native** and **Expo**.
 
-- Live city search and GPS location
-- Current weather, hourly forecast and 5-day forecast
-- Temperature chart without SVG dependencies
-- Favorites and recent searches persisted with AsyncStorage
-- Offline last-good-weather cache
-- Light / Dark / System themes
-- Celsius / Fahrenheit
-- English / French / Arabic UI text
-- Local weather notifications
-- Optional Node/Express backend with short in-memory caching
-- EAS profiles for development APK, preview APK and production AAB
+The project was developed to provide a clean and practical mobile weather experience while exploring React Native, location services, API integration, local storage, and backend development.
 
-## Install app dependencies
+## 📱 Preview
 
-From the app folder:
+![WeatherApp Preview](assets/weatherapp-preview.jpg)
 
-```powershell
-npx.cmd expo install expo-location @react-native-async-storage/async-storage expo-notifications
+## ✨ Features
+
+* 🌤️ Current weather information
+* 📅 Weather forecast
+* 🕐 Hourly forecast
+* 📍 Location-based weather
+* 🌙 Dark / Light mode
+* 🔔 Notification support
+* 💾 Local storage
+* 📱 Mobile-first interface
+
+## 🛠️ Technologies
+
+* React Native
+* Expo
+* JavaScript
+* Node.js
+* Express
+* Git
+* GitHub
+
+## 📂 Project Structure
+
+```text
+WeatherApp/
+│
+├── assets/
+├── components/
+├── server/
+├── services/
+├── storage/
+├── App.js
+├── index.js
+├── app.json
+├── eas.json
+├── package.json
+└── README.md
 ```
 
-Then:
+## 🚀 Getting Started
 
-```powershell
-npx.cmd expo start -c
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/yacine-abd/WeatherApp.git
 ```
 
-## Optional backend
+### 2. Open the project
 
-```powershell
+```bash
+cd WeatherApp
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the application
+
+```bash
+npx expo start
+```
+
+Then open the application using an Android emulator, iOS simulator, or Expo Go.
+
+## 🔧 Backend
+
+The project includes a backend located in:
+
+```text
+server/
+```
+
+To install its dependencies:
+
+```bash
 cd server
-npm.cmd install
-npm.cmd start
+npm install
 ```
 
-Then expose the server to the phone using your PC LAN IP:
+## 📱 Android Build
 
-```powershell
-$env:EXPO_PUBLIC_API_URL="http://YOUR-PC-LAN-IP:3000"
+The project is configured for Expo Application Services (EAS).
+
+The EAS configuration can be found in:
+
+```text
+eas.json
 ```
 
-The current app bundle is configured to use Open-Meteo directly; the backend is included as the next-stage architecture and can be wired by changing the API service.
+## 📌 Project Status
 
-## EAS builds
+🟢 **Active portfolio project**
 
-```powershell
-npx eas-cli@latest login
-npx eas-cli@latest build --platform android --profile preview
-npx eas-cli@latest build --platform android --profile production
-```
+This project demonstrates my experience with mobile application development, API integration, location services, local storage, and the React Native ecosystem.
 
-Preview produces an APK for direct installation; production produces an Android App Bundle for store distribution.
+## 👨‍💻 Author
 
-## Use the optional backend
+**Yacine Abdelli**
 
-The app service supports `EXPO_PUBLIC_API_URL`. Set it before starting Expo:
+Web Developer & React Native Developer
 
-```powershell
-$env:EXPO_PUBLIC_API_URL="http://YOUR-PC-LAN-IP:3000"
-npx.cmd expo start -c
-```
+[GitHub](https://github.com/yacine-abd)
 
-The Node server provides `/health`, `/geocode`, and `/weather` and adds a short in-memory cache.
+[Portfolio](https://yacine-abd.github.io/portfolio/)
 
-Local notifications are supported in Expo Go; remote push notifications on Android require a development build according to Expo's notifications documentation.
+---
+
+⭐ If you find this project interesting, consider giving it a star!
+ng to Expo's notifications documentation.
